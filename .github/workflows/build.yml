@@ -18,7 +18,7 @@ jobs:
       - name: Pura ja rakenna
         run: |
           mkdir proj
-          unzip -q stack-bot-src.zip -d proj
+          unzip -q "stack-bot-src (1).zip" -d proj
           cd proj
           gradle --no-daemon assembleDebug
       - uses: softprops/action-gh-release@v2
